@@ -1,8 +1,8 @@
-services:
+﻿services:
   - type: web
-    name: oem-key-finder
-    env: python
+    name: hyundai
+    runtime: python
     plan: free
     buildCommand: ""
-    startCommand: python3 web_app.py
+    startCommand: python OEM_Key_Finder_Hyundai_Kia_SINGLE_FILE.py --host 0.0.0.0 --port $PORT
     healthCheckPath: /api/health
